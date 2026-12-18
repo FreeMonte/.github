@@ -3,3 +3,7 @@ a project to make the Samsung Monte GT-S5620 a more open plaftorm, possibly reim
 ## current progress:
 - a somewhat working bootloader based on original bootchain (to be released)
 - lots of docs (to be released)
+note: we will archive official broadcom tools, etc for unbricking via uart which works over the micro USB port - 619k ohm resistor over gnd and id pin
+maintainers:
+@rewi7d
+@noxii7d
